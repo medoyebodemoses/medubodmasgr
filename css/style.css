@@ -1,0 +1,344 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(186, 186, 190);
+    height: 80vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 70px;
+    gap: 20px;
+
+    /* i aasume that their parent is body bcs, they have no particular parent*/
+    display: grid;
+
+    grid-template-areas:
+        /* "bx1 bx1 bx2 bx4"*/
+        /*"bx3 bx5 bx5 bx4" */
+        "bx1 bx1 bx2 bx5"
+        "bx3 bx4 bx4 bx5"
+    ;
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+@media screen and (max-width:768px) {
+    body {
+ 
+        height: auto;
+        /* i aasume that their parent is body bcs, they have no particular parent*/
+        display: grid;
+
+        grid-template-areas:
+            /* "bx1 bx1 bx2 bx4"*/
+            /*"bx3 bx5 bx5 bx4" */
+
+            "bx1"
+            "bx1"
+            "bx2"
+            "bx3"
+            "bx4"
+            "bx4"
+            "bx5"
+            "bx5"
+        ;
+
+        grid-template-columns:1fr;
+        grid-template-rows:1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
+.box1 {
+    background-color: rgb(155, 32, 255);
+    padding: 20px;
+    border-radius: 12px;
+}
+@media screen and (max-width:780px) {
+    .box1 {
+    background-color: rgb(155, 32, 255);
+    padding: 20 20 0 20px;
+    border-radius: 12px;
+    min-height: 20px;
+    min-width: 300px;
+} 
+}
+
+
+.box2 {
+    background-color: rgb(92, 92, 117);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+@media screen and (max-width:780px) {
+    .box2 {
+    background-color: rgb(92, 92, 117);
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 60px;
+    min-width: 300px;
+} 
+}
+
+.box3 {
+    background-color: rgb(223, 223, 228);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+@media screen and (max-width:780px) {
+    .box3 {
+     background-color: rgb(223, 223, 228);
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 60px;
+
+    min-width: 300px;
+} 
+}
+
+
+.box4 {
+    background-color: rgb(7, 7, 7);
+    padding: 20px;
+    border-radius: 12px;
+}
+.box4 h5, h6{
+   text-align: justify;
+}
+
+
+@media screen and (max-width:780px) {
+    .box4 {
+    background-color: rgb(7, 7, 7);
+    padding: 20px;
+    border-radius: 12px;
+    min-height:60px;
+    min-width: 300px;
+} 
+}
+
+
+.box5 {
+    background-color: rgb(252, 252, 252);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: justify;
+}
+.box5 h5 {
+  
+    text-align: justify;
+}
+
+@media screen and (max-width:780px) {
+    .box5 {
+  background-color: rgb(252, 252, 252);
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 60px;
+    min-width: 300px;
+} 
+}
+
+/*working now*/
+.box1 {
+    grid-area: bx1;
+}
+
+.box2 {
+    grid-area: bx2;
+}
+
+.box3 {
+    grid-area: bx3;
+}
+
+.box4 {
+    grid-area: bx4;
+}
+
+.box5 {
+    grid-area: bx5;
+}
+
+/* interbal componest workinf start from here. for box 1*/
+.box1card {
+    display: flex;
+    color: rgb(252, 226, 78);
+}
+
+.box1card h4 {
+    margin-left: 20px;
+}
+
+.box1card img {
+    height: 25px;
+}
+
+.containerbox1 p {
+    margin-left: 40px;
+    color: white;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.box1 {
+    color: white;
+}
+
+.containerbox1 h5 {
+    font-style: normal;
+}
+
+.box1 h6 {
+    font-style: italic;
+    font-size: small;
+    font-weight: lighter;
+}
+
+.box1 {
+    color: white;
+}
+
+/* interbal componest workinf start from here. for box 2*/
+.box2card {
+    display: flex;
+    color: rgb(252, 226, 78);
+}
+
+.box2card h4 {
+    margin-left: 20px;
+}
+
+.box2card img {
+    height: 25px;
+}
+
+.containerbox2 p {
+    margin-left: 40px;
+    color: white;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.containerbox2 h5 {
+    font-style: normal;
+}
+
+.box2 h6 {
+    font-style: italic;
+    font-size: small;
+    font-weight: lighter;
+}
+
+.box2 {
+    color: white;
+}
+
+/* interbal componest workinf start from here. for box 3*/
+.box3card {
+    display: flex;
+    color: rgb(31, 7, 240);
+}
+
+.box3card h4 {
+    margin-left: 20px;
+}
+
+.box3card img {
+    height: 25px;
+}
+
+.containerbox3 p {
+    margin-left: 40px;
+    color: rgb(19, 3, 3);
+    font-size: 11px;
+    font-style: italic;
+}
+
+.box3 {
+    color: rgb(36, 26, 26);
+}
+
+.containerbox3 h5 {
+    font-style: normal;
+}
+
+.box3 h6 {
+    font-style: italic;
+    font-size: small;
+    font-weight: lighter;
+}
+
+/* interbal componest workinf start from here. for box 4*/
+.box4card {
+    display: flex;
+    color: rgb(250, 250, 252);
+}
+
+.box4card h4 {
+    margin-left: 20px;
+}
+
+.box4card img {
+    height: 25px;
+}
+
+.containerbox4 p {
+    margin-left: 40px;
+    color: rgb(240, 233, 233);
+    font-size: 11px;
+    font-style: italic;
+}
+
+.box4 {
+    color: rgb(247, 236, 236);
+}
+
+.containerbox4 h5 {
+    font-style: normal;
+}
+
+.box4 h6 {
+    font-style: italic;
+    font-size: small;
+    font-weight: lighter;
+}
+
+/* interbal componest workinf start from here. for box 5*/
+.box5card {
+    display: flex;
+    color: rgb(37, 44, 42);
+}
+
+.box5card h4 {
+    margin-left: 20px;
+}
+
+.box5card img {
+    height: 25px;
+}
+
+.containerbox5 p {
+    margin-left: 40px;
+    color: rgb(31, 29, 29);
+    font-size: 11px;
+    font-style: italic;
+}
+
+.box5 {
+    color: rgb(26, 4, 4);
+}
+
+.containerbox5 h5 {
+    font-style: normal;
+}
+
+.box5 h6 {
+    font-style: italic;
+    font-size: small;
+    font-weight: lighter;
+}
